@@ -1,6 +1,6 @@
 import { Text, View, StyleSheet, ImageBackground } from "react-native";
 import React, { Component } from "react";
-import img from "../../assets/images/coffee-icon.png";
+import img from "../assets/images/coffee-icon.png";
 
 export class explore extends Component {
   render() {
